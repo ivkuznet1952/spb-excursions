@@ -957,6 +957,32 @@
                             <div class="trip-price">по запросу</div>
                     </div>
                     
+                    <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 32 )">
+                            
+                                <div class="trip-thumb-placeholder">🌉</div>
+                            
+
+                            <div class="trip-info">
+                                <div class="trip-title">Таинственный Петербург</div>
+                                
+                            </div>
+
+                            <div class="trip-price">по запросу</div>
+                    </div>
+                    
+                    <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 33 )">
+                            
+                                <div class="trip-thumb-placeholder">🌉</div>
+                            
+
+                            <div class="trip-info">
+                                <div class="trip-title">Гранд-макет Россия</div>
+                                
+                            </div>
+
+                            <div class="trip-price">по запросу</div>
+                    </div>
+                    
                 </div>
             
         </section>
@@ -1092,7 +1118,7 @@
 
     <footer class="footer">
         <div>ИП Рыпин Дмитрий Рудоьфович , ИНН 780123456789</div>
-        <div>© 2026 Авторские экскурсии по Санкт-Петербургу · Актуально: v1.12 от 27.12.2026 01:51</div>
+        <div>© 2026 Авторские экскурсии по Санкт-Петербургу · Актуально: v1.13 от 27.12.2026 02:22</div>
     </footer>
 
 </div>
@@ -1196,6 +1222,10 @@
     <template id="trip-desc-30"></template>
 
     <template id="trip-desc-31"></template>
+
+    <template id="trip-desc-32"></template>
+
+    <template id="trip-desc-33"></template>
 
 
 <script>
@@ -1540,6 +1570,28 @@
             hours: "Старт с 10:00 до 16:00",
             durations: ["1 ч","1.5 ч","2 ч"],
             types: ["индивидуальная в музее","пешеходная (без транспорта)"],
+            images: []
+        },
+        
+        "32": {
+            id:  32 ,
+            name: "Таинственный Петербург",
+            announce: "",
+            price: "по запросу",
+            hours: "Старт с 09:00 до 21:00",
+            durations: ["2 ч","3 ч"],
+            types: ["на машине гида индивидуальная до 6 гостей","на транспорте заказчика (машина, автобус)"],
+            images: []
+        },
+        
+        "33": {
+            id:  33 ,
+            name: "Гранд-макет Россия",
+            announce: "",
+            price: "по запросу",
+            hours: "Старт с 10:00 до 18:00",
+            durations: ["1 ч","1.5 ч","2 ч"],
+            types: ["индивидуальная в музее","на транспорте заказчика (машина, автобус)","пешеходная (без транспорта)"],
             images: []
         },
         
