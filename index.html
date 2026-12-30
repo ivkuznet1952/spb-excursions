@@ -109,19 +109,7 @@
         .col-header h2 { font-size: 16px; font-weight: 700; line-height: 1.3; }
 
         .trip-list { display: flex; flex-direction: column; gap: 10px; }
-        .trip-row {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            padding: 9px;
-            border-radius: 13px;
-            border: 1px solid #f1f5f9;
-            background: #fafafa;
-            text-decoration: none;
-            color: inherit;
-            transition: border-color 0.15s, background 0.15s;
-        }
-        .trip-row:hover { border-color: #bfdbfe; background: #f8fafc; }
+
         .trip-thumb {
             width: 60px;
             height: 60px;
@@ -141,8 +129,6 @@
             font-size: 20px;
             flex-shrink: 0;
         }
-        .trip-info { flex: 1; min-width: 0; }
-        .trip-title { font-size: 13.5px; font-weight: 700; color: var(--text); line-height: 1.3; margin-bottom: 2px; }
         .trip-announce {
             font-size: 11.5px;
             color: var(--muted);
@@ -151,14 +137,57 @@
             -webkit-box-orient: vertical;
             overflow: hidden;
         }
+
+        .trip-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            padding: 10px;
+            border-radius: 13px;
+            border: 1px solid #f1f5f9;
+            background: #fafafa;
+            text-decoration: none;
+            color: inherit;
+            transition: border-color 0.15s, background 0.15s;
+        }
+        .trip-row:hover { border-color: #bfdbfe; background: #f8fafc; }
+        .trip-info {
+            flex: 1;
+            min-width: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+        .trip-title {
+            font-size: 13.5px;
+            font-weight: 700;
+            color: var(--text);
+            line-height: 1.35;
+        }
+        .trip-bottom {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            gap: 6px;
+            margin-top: 2px;
+        }
+        .badge-group {
+            background: #f3e8ff;
+            color: #6b21a8;
+            border: 1px solid #e9d5ff;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 7px;
+            border-radius: 7px;
+        }
         .trip-price {
-            flex-shrink: 0;
             background: var(--accent-soft);
             color: var(--accent);
             font-size: 12px;
             font-weight: 700;
-            padding: 5px 9px;
-            border-radius: 9px;
+            padding: 3px 9px;
+            border-radius: 8px;
             white-space: nowrap;
         }
 
@@ -463,6 +492,7 @@
 
             
                 <div class="trip-list">
+
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 5 )">
                             
@@ -472,14 +502,19 @@
                                      alt="Кронштадт - морская столица России" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Кронштадт - морская столица России</div>
-                                
-                                    <div class="trip-announce">Вы увидите знаменитый Морской Никольский Собор на Якорной площади, памятник Петру I, Петровский док и разводной мост, Футшток и Синий мост, военные корабли, Остров Фортов... Индивидуальная экскурсия в Кронштадт из Санкт-Петербурга до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу и форту Риф. </div>
+                        <div class="trip-info">
+                            <div class="trip-title">Кронштадт - морская столица России</div>
+                            
+                                <div class="trip-announce">На моей машине, вашем транспорте. Вы увидите знаменитый Морской Никольский Собор на Якорной площади, памятник Петру I, Петровский док и разводной мост, Футшток и Синий мост, военные корабли, Остров Фортов... Индивидуальная экскурсия в Кронштадт из Санкт-Петербурга до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу и форту Риф. </div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 4 )">
@@ -490,14 +525,19 @@
                                      alt="Экскурсия в Царское Село с гидом" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Экскурсия в Царское Село с гидом</div>
-                                
-                                    <div class="trip-announce">Вы увидите Екатерининский дворец и Янтарную комнату, прогуляетесь по парку с персональным гидом. Индивидуальная экскурсия до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу и паркам ГМЗ Царское село. </div>
+                        <div class="trip-info">
+                            <div class="trip-title">Экскурсия в Царское Село с гидом</div>
+                            
+                                <div class="trip-announce">На моей машине, вашем транспорте, или пешком. Вы увидите Екатерининский дворец и Янтарную комнату, прогуляетесь по парку с персональным гидом. Индивидуальная экскурсия до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу и паркам ГМЗ Царское село. </div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 2 )">
@@ -505,17 +545,22 @@
                                 
                                 <img src="images/thumb_img_1798564514999738753.webp"
                                      onerror="this.onerror=null;this.src='images\/img_1798564514999738753.webp'"
-                                     alt="Гатчина с индивидуальным гидом во дворце " class="trip-thumb">
+                                     alt="Гатчина с индивидуальным гидом во дворце" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Гатчина с индивидуальным гидом во дворце </div>
-                                
-                                    <div class="trip-announce">Гатчинский дворец дышит историей, вы увидите уникальные парадные залы и колекцию оружия Орлова, Павла Петровича и других хозяев дворца... Не зря Гатчину называли до революции загородным эрмитажем. Вас ждет индивидуальная в Гатчинском дворце и парк до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу, Ленобласти и ГМЗ Гатчина. Эта экскурсия раскроет вам историческую эпоху!</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Гатчина с индивидуальным гидом во дворце</div>
+                            
+                                <div class="trip-announce">На моей машине, вашем транспорте, или пешком. Гатчинский дворец дышит историей, вы увидите уникальные парадные залы и колекцию оружия Орлова, Павла Петровича и других хозяев дворца... Не зря Гатчину называли до революции загородным эрмитажем. Вас ждет индивидуальная в Гатчинском дворце и парк до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу, Ленобласти и ГМЗ Гатчина. Эта экскурсия раскроет вам историческую эпоху!</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 7 )">
@@ -526,14 +571,19 @@
                                      alt="Выборг - удивительный город" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Выборг - удивительный город</div>
-                                
-                                    <div class="trip-announce">Выборг уникальный средневековый порубежный грод: шведский, российский, финский и советский... Вы увидите и узнаете максимально много интересного. Вас ждет парк Монрепо, замок, Часовая башня по авторскому маршруту.</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Выборг - удивительный город</div>
+                            
+                                <div class="trip-announce">На моей машине или вашем транспорте. Выборг это уникальный средневековый порубежный грод: шведский, российский, финский и советский... Вы увидите и узнаете максимально много интересного. Вас ждет парк Монрепо, замок, Часовая башня по авторскому маршруту.</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 10 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 11 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 1 )">
@@ -541,17 +591,22 @@
                                 
                                 <img src="images/3b9d7a5ab0d509a4.jpg"
                                      onerror="this.onerror=null;this.src='images\/3b9d7a5ab0d509a4.jpg'"
-                                     alt="Фонтаны Петергофа - фотопрогулка" class="trip-thumb">
+                                     alt="Фонтаны Петергофа - прогулка с собеседником-фотографом" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Фонтаны Петергофа - фотопрогулка</div>
-                                
-                                    <div class="trip-announce">Очень красивая прогулка по Нижнему парку: мы увидим и сделаем фотографии у всех фонтанов, а при желании сможем посетить Большой или один из малых дворцов и Гроты. По дороге гид расскажет о фонтанной системе, истории Петергофа и Петергофской дороге.</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Фонтаны Петергофа - прогулка с собеседником-фотографом</div>
+                            
+                                <div class="trip-announce">На моей машине или вашем транспорте, пешком. Очень красивая прогулка по Нижнему парку: мы увидим и сделаем фотографии у всех фонтанов, а при желании сможем посетить Большой или один из малых дворцов и Гроты. По дороге гид расскажет о фонтанной системе, истории Петергофа и Петергофской дороге.</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 11 )">
@@ -562,12 +617,17 @@
                                      alt="Дорога Жизни" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Дорога Жизни</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Дорога Жизни</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 12 )">
@@ -578,12 +638,17 @@
                                      alt="Провыв Блокады, Невский пятачок" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Провыв Блокады, Невский пятачок</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Провыв Блокады, Невский пятачок</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 13 )">
@@ -594,12 +659,17 @@
                                      alt="Павловск" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Павловск</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Павловск</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 14 )">
@@ -610,12 +680,17 @@
                                      alt="Карелия - Рускеала, Сортавала 1 день" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Карелия - Рускеала, Сортавала 1 день</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Карелия - Рускеала, Сортавала 1 день</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 12 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 12 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 15 )">
@@ -626,12 +701,17 @@
                                      alt="Карелия - Рускеала, Сортавала 2 дня &#43; отель" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Карелия - Рускеала, Сортавала 2 дня &#43; отель</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Карелия - Рускеала, Сортавала 2 дня &#43; отель</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 24 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 24 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 16 )">
@@ -642,12 +722,17 @@
                                      alt="Ораниенбаум (Меншиковский дворец, Катальная горка)" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Ораниенбаум (Меншиковский дворец, Катальная горка)</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Ораниенбаум (Меншиковский дворец, Катальная горка)</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 19 )">
@@ -658,12 +743,17 @@
                                      alt="Тихвин" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Тихвин</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Тихвин</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 10 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 10 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 20 )">
@@ -674,12 +764,17 @@
                                      alt="Тихвин &#43; Старая Ладога" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Тихвин &#43; Старая Ладога</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Тихвин &#43; Старая Ладога</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 12 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 12 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 21 )">
@@ -690,12 +785,17 @@
                                      alt="Старая и Новая Ладога" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Старая и Новая Ладога</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Старая и Новая Ладога</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 10 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 10 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 22 )">
@@ -706,12 +806,17 @@
                                      alt="Шлиссельбург и крепость Орешек" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Шлиссельбург и крепость Орешек</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Шлиссельбург и крепость Орешек</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 7 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 7 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 23 )">
@@ -722,12 +827,17 @@
                                      alt="Комарово, Репино, Сестрорецк, Зеленогорск" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Комарово, Репино, Сестрорецк, Зеленогорск</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Комарово, Репино, Сестрорецк, Зеленогорск</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    по запросу
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">по запросу</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 24 )">
@@ -738,12 +848,17 @@
                                      alt="Петергофская дорога" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Петергофская дорога</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Петергофская дорога</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 34 )">
@@ -754,12 +869,17 @@
                                      alt="Монастырь Александра Свирского" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Монастырь Александра Свирского</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Монастырь Александра Свирского</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    по запросу
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">по запросу</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 35 )">
@@ -770,12 +890,17 @@
                                      alt="Гатчинский район - знакомый и не знакомый" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Гатчинский район - знакомый и не знакомый</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Гатчинский район - знакомый и не знакомый</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 10 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 10 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 39 )">
@@ -786,12 +911,17 @@
                                      alt="Гатчина и Павловск - разные и прекрасные!" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Гатчина и Павловск - разные и прекрасные!</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Гатчина и Павловск - разные и прекрасные!</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 10 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 10 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 38 )">
@@ -802,14 +932,19 @@
                                      alt="Экскурсионный трансфер с пригородной экскурсией" class="trip-thumb">
                             
 
-                            <div class="trip-info">
-                                <div class="trip-title">Экскурсионный трансфер с пригородной экскурсией</div>
-                                
-                                    <div class="trip-announce">Экскурсионный трансфер по Санкт-Петербургу аэропорт/вокзал Выгодно как по прибытии в город, так и при выезде домой!</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Экскурсионный трансфер с пригородной экскурсией</div>
+                            
+                                <div class="trip-announce">Экскурсионный трансфер по Санкт-Петербургу аэропорт/вокзал Выгодно как по прибытии в город, так и при выезде домой!</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 9 500 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 9 500 ₽</div>
                     </div>
                     
                 </div>
@@ -831,17 +966,21 @@
                                 
                                 <img src="images/thumb_img_1797710394258673476.webp"
                                      onerror="this.onerror=null;this.src='images\/img_1797710394258673476.webp'"
-                                     alt="Обзорная по Санкт-Петербургу на автомобиле" class="trip-thumb">
+                                     alt="Обзорная по Санкт-Петербургу" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Обзорная по Санкт-Петербургу на автомобиле</div>
-                                
-                                    <div class="trip-announce">С аттестованным гидом вы увидите основные достопримечательности города, узнаете историю, сделаете фото и полюбите Санкт-Петербург.</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Обзорная по Санкт-Петербургу</div>
+                            
+                                <div class="trip-announce">На моей машине, вашем транспорте. С аттестованным гидом вы увидите основные достопримечательности города, узнаете историю, сделаете фотографии и полюбите Санкт-Петербург.</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 3 )">
@@ -849,17 +988,21 @@
                                 
                                 <img src="images/8c5c3338d1421f77.jpg"
                                      onerror="this.onerror=null;this.src='images\/8c5c3338d1421f77.jpg'"
-                                     alt="Прогулка но Невскому" class="trip-thumb">
+                                     alt="Прогулка но Невскому проспекту" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Прогулка но Невскому</div>
-                                
-                                    <div class="trip-announce">Прогуляемся по Невскому проспекту и Вы услышите много интересного об истории Санкт-Петербурга, самом Невском проспекте.</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Прогулка но Невскому проспекту</div>
+                            
+                                <div class="trip-announce">Прогуляемся по Невскому проспекту и Вы услышите много интересного об истории Санкт-Петербурга, Невском проспекте и окружающих его площадях.</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 4 500 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 4 500 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 8 )">
@@ -867,17 +1010,21 @@
                                 
                                 <img src="images/thumb_img_1798314892200137733.webp"
                                      onerror="this.onerror=null;this.src='images\/img_1798314892200137733.webp'"
-                                     alt="Экскурсия по новой туристской географии" class="trip-thumb">
+                                     alt="Экскурсия по новой туристской географии Питера" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Экскурсия по новой туристской географии</div>
-                                
-                                    <div class="trip-announce">Видовая экскурсия на машине с тоннелем под морскими кораблями и мостом над ними же... Виды в хорошую погоду и на закате фанстастические. Я могу даже к классической обзорной экскурсии добавить объекты &#34;Новой Географии&#34;, а Лахта-центр отлично ложится на поездку в Кронштадт... Санкт-Петербург остается самим собой, а &#34;Газпромбург&#34; эпохи Путина его гармонично дополняет. </div>
+                        <div class="trip-info">
+                            <div class="trip-title">Экскурсия по новой туристской географии Питера</div>
+                            
+                                <div class="trip-announce">На моей машине или вашем транспорте.  Видовая экскурсия на машине с тоннелем под морскими кораблями и мостом над ними же... Виды в хорошую погоду и на закате фанстастические. Я могу даже к классической обзорной экскурсии добавить объекты &#34;Новой Географии&#34;, а Лахта-центр отлично ложится на поездку в Кронштадт... Санкт-Петербург остается самим собой, а &#34;Газпромбург&#34; эпохи Путина его гармонично дополняет. </div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 9 )">
@@ -887,17 +1034,21 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798317903561593337.webp'"
                                      alt="Блокада и оборона Ленинграда" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Блокада и оборона Ленинграда</div>
-                                
-                                    <div class="trip-announce">Блокада и оборона Ленинграда с посещением Пискаревского кладбища (на транспорте),
+                        <div class="trip-info">
+                            <div class="trip-title">Блокада и оборона Ленинграда</div>
+                            
+                                <div class="trip-announce">Блокада и оборона Ленинграда с посещением Пискаревского кладбища (на транспорте),
 Блокада и оборона Ленинграда &#43; экскурсия по музею Обороны Ленинграда в особняке Румянцева (на транспорте),
 </div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 10 )">
@@ -907,15 +1058,19 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798320063159223027.webp'"
                                      alt="Блокадная прогулка по Ленинграду" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Блокадная прогулка по Ленинграду</div>
-                                
-                                    <div class="trip-announce">Пешеходная экскурсия по Блокадному Ленинграду позволит представить всю сложность тех далеких дней, вы увидите Невский проспект и его окружение глазами того сложнейшего для ленинградцев времени...</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Блокадная прогулка по Ленинграду</div>
+                            
+                                <div class="trip-announce">Пешеходная экскурсия по Блокадному Ленинграду позволит представить всю сложность тех далеких дней, вы увидите Невский проспект и его окружение глазами того сложнейшего для ленинградцев времени...</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 3 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 3 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 17 )">
@@ -925,13 +1080,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798323957875538973.webp'"
                                      alt="Ораниенбаум (парк, Меншиковский дворец)" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Ораниенбаум (парк, Меншиковский дворец)</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Ораниенбаум (парк, Меншиковский дворец)</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 18 )">
@@ -941,13 +1100,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798324135658310614.webp'"
                                      alt="Ораниенбаум (Китайский &#43; Меншиковский дворец, Катальная горка)" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Ораниенбаум (Китайский &#43; Меншиковский дворец, Катальная горка)</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Ораниенбаум (Китайский &#43; Меншиковский дворец, Катальная горка)</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    по запросу
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">по запросу</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 25 )">
@@ -957,13 +1120,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798506411840398535.webp'"
                                      alt="Разведение мостов над Невой на авто" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Разведение мостов над Невой на авто</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Разведение мостов над Невой на авто</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 8 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 8 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 26 )">
@@ -973,15 +1140,19 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798506630123956287.webp'"
                                      alt="Историческая обзорная по Санкт-Петербургу" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Историческая обзорная по Санкт-Петербургу</div>
-                                
-                                    <div class="trip-announce">Вы увидите город по другому: с графическими изоражениями и планами, узнаете историю создания. Рассказ по периодам правления императоров (авторская). </div>
+                        <div class="trip-info">
+                            <div class="trip-title">Историческая обзорная по Санкт-Петербургу</div>
+                            
+                                <div class="trip-announce">На моей машине, вашем транспорте, или пешком. Вы увидите город по другому: с графическими изоражениями и планами, узнаете историю создания. Рассказ по периодам правления императоров (авторская). </div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 27 )">
@@ -991,13 +1162,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798506499859103682.webp'"
                                      alt="Петровский Петербург" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Петровский Петербург</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Петровский Петербург</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 28 )">
@@ -1007,13 +1182,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798371310328981785.webp'"
                                      alt="Храмы Петербурга" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Храмы Петербурга</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Храмы Петербурга</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    по запросу
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">по запросу</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 29 )">
@@ -1023,13 +1202,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798368127089511168.webp'"
                                      alt="Рождественская праздничная вечерняя" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Рождественская праздничная вечерняя</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Рождественская праздничная вечерняя</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 30 )">
@@ -1039,13 +1222,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798329274829858563.webp'"
                                      alt="Нарвская - пешеходная экскурсия" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Нарвская - пешеходная экскурсия</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Нарвская - пешеходная экскурсия</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 3 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 3 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 31 )">
@@ -1055,13 +1242,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798368637779282800.webp'"
                                      alt="Петропавловская крепость пешеходная" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Петропавловская крепость пешеходная</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Петропавловская крепость пешеходная</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 3 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 3 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 32 )">
@@ -1071,13 +1262,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798368473451962523.webp'"
                                      alt="Таинственный Петербург" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Таинственный Петербург</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Таинственный Петербург</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 33 )">
@@ -1087,13 +1282,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798328372456962873.webp'"
                                      alt="Гранд-макет Россия" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Гранд-макет Россия</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Гранд-макет Россия</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    по запросу
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">по запросу</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 36 )">
@@ -1103,13 +1302,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798538962999200664.webp'"
                                      alt="Пешеходная по центру Санкт-Петербурга" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Пешеходная по центру Санкт-Петербурга</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Пешеходная по центру Санкт-Петербурга</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 37 )">
@@ -1119,16 +1322,20 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798548959560690779.webp'"
                                      alt="Экскурсионный трансфер по Санкт-Петербургу" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Экскурсионный трансфер по Санкт-Петербургу</div>
-                                
-                                    <div class="trip-announce">Экскурсионный трансфер по Санкт-Петербургу аэропорт/вокзал
+                        <div class="trip-info">
+                            <div class="trip-title">Экскурсионный трансфер по Санкт-Петербургу</div>
+                            
+                                <div class="trip-announce">Экскурсионный трансфер по Санкт-Петербургу аэропорт/вокзал
 Выгодно как по прибытии в город, так и при выезде домой!</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 6 500 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 6 500 ₽</div>
                     </div>
                     
                     <div class="trip-row" style="cursor: pointer;" onclick="openTripModal( 40 )">
@@ -1138,13 +1345,17 @@
                                      onerror="this.onerror=null;this.src='images\/img_1798574882548439661.webp'"
                                      alt="Пешеходная экскурсия по Петербургу" class="trip-thumb">
                             
-
-                            <div class="trip-info">
-                                <div class="trip-title">Пешеходная экскурсия по Петербургу</div>
+                        <div class="trip-info">
+                            <div class="trip-title">Пешеходная экскурсия по Петербургу</div>
+                            
+                            <div class="trip-bottom">
+                                <div class="trip-price">
+                                    от 5 000 ₽
+                                </div>
                                 
                             </div>
+                        </div>
 
-                            <div class="trip-price">от 5 000 ₽</div>
                     </div>
                     
                 </div>
@@ -1203,6 +1414,11 @@
                     </a>
                 
 
+                
+                    <a href="https://max/@se1000023761_bot" target="_blank" class="contact-item">
+                        <span>💬</span>
+                        <span>Мессенджер MAX</span>
+                    </a>
                 
 
                 
@@ -1282,7 +1498,7 @@
 
     <footer class="footer">
         <div>ИП Рыпин Дмитрий Рудоьфович , ИНН 780123456789</div>
-        <div>© 2026 Авторские экскурсии по Санкт-Петербургу · Актуально: v1.27 от 30.12.2026 00:50</div>
+        <div>© 2026 Авторские экскурсии по Санкт-Петербургу · Актуально: v1.28 от 31.12.2026 01:33</div>
     </footer>
 
 </div>
@@ -1367,7 +1583,7 @@
     <template id="trip-desc-38"><p>1 вариант.</p><p>Я вас встречу у вокзала или в аэропорту Пулково и мы сразу поедем в выбранный вами пригород Санкт-Петербурга до размещения в отеле (не раньше 14:00 обычно).</p><p>2 вариант.</p><p>Я встречу вас у отеля и мы поедем на пригородную экскурсию, которую завершим в аэропорту или на вокзале в нужное вам время.</p><p><br></p><p>Пушкин, Павловск, Гатчина, Кронштадт, Выборг...</p><p>О программе экскурсии, питании мы предварительно договоримся. </p><p>Важно знать день недели, так как во дворцах бывают выходные дни.</p><p>Ваш багаж будет с комфортом путешествовать в багажнике машины.</p><p><br></p><p>Важно.</p><ol><li data-list="bullet"><span class="ql-ui" contenteditable="false"></span>В стоимость входит трансфер для 1–8 пассажиров на легковом автомобиле.</li><li data-list="bullet"><span class="ql-ui" contenteditable="false"></span>Встречу вас в аэропорту или вокзале, проведу загородную экскурсию (Пушкин, Павловск, Гатчина, Кронштадт, Выборг...) и довезу до отеля в пределах Санкт-Петербурга. Или наоборот....</li><li data-list="bullet"><span class="ql-ui" contenteditable="false"></span>По желанию, мы можем посетить музеи или остановиться на обед.</li><li data-list="bullet"><span class="ql-ui" contenteditable="false"></span>Входные билеты, парковки, питание и продление времени поездки оплачиваются дополнительно.</li></ol><p><br></p><p>Вы не платите за трансфер = оплата только за саму пригородную экскурсию!</p><p>Внимание: </p><p>городские экскурсии кооче, но час работы там стоит дороже (другое поле бронирования).</p></template>
 
 
-    <template id="trip-desc-6"><p>🚗 Увидьте Петербург с лучших видовых точек в комфортном авто, с профессиональным гидом. </p><p>За 2–4 часа маршрут охватывает главные достопримечательности города: вы узнаете историю мест, сделаете красивые фото и по-настоящему полюбите Петербург.</p><p>📍 Что увидите на маршруте:</p><p> - набережные Невы</p><p> - Невский проспект и Казанский собор</p><p> - Стрелку Васильевского острова и панорамы реки Невы</p><p> - Петропавловскую крепость</p><p> - Здание 12 коллегий (университет)</p><p> - Мосты и парадный центр города</p><p> - Адмиралтейство</p><p> - Сенатскую площадь и Медный всадник</p><p> - Исаакиевскую площадь</p><p> - Дворцовую площадь</p><p> - Марсово поле</p><p> - Михайловский дворец и Инженерный замок</p><p> - Крейсер «Аврора»</p><p> - Смольный собор и Смольный</p><p>По пути — многочисленные непродолжительные остановки для фотографий. </p><p>Маршрут гибкий: программу скорректируем в процессе под ваши пожелания.</p><p>🚘 Выберите удобный транспорт:</p><p> - ваш собственный автомобиль</p><p> - седан Citroën C4 до 4 гостей</p><p> - панорамный Peugeot 3008 до 4 гостей</p><p> - панорамный минивэн Ford Tourneo до 6 гостей</p><p>⏱ Длительность на выбор: 2, 3 часа и на целый день.</p><p>💰 <strong>Стоимость за 3 часа</strong>:</p><p> 🔸 экскурсия на вашем транспорте 5000₽ (без машины гида),</p><p> 🔸 на седане Ситроен С4 до 4 гостей 8000₽,</p><p> 🔸 на панорамном Пежо 3008 до 4 гостей 9000₽,</p><p> 🔸 на панорамном минивэне Ford Tourneo до 6 гостей 11000₽.</p><p>💰 <strong>Стоимость за 4 часа</strong>:</p><p> 🔸 экскурсия на вашем транспорте 6500₽,</p><p> 🔸 на седане Ситроен С4 до 4 гостей 9500₽,</p><p> 🔸 на панорамном Пежо 3008 до 4 гостей 10500₽,</p><p> 🔸 на панорамном минивэне Ford Tourneo до 6 гостей 12500₽.</p><p>💰 <strong>Стоимость за 2 часа</strong>:</p><p> 🔸 экскурсия на вашем транспорте 4000₽,</p><p> 🔸 на седане Ситроен С4 до 4 гостей 6500₽,</p><p> <strong>🔸 </strong>на панорамном Пежо 3008 до 4 гостей 7500₽,</p><p>🔸 на панорамном минивэне Ford Tourneo до 6 гостей 9000₽.</p><p>✅ В стоимость входит:</p><p> - профессиональная экскурсия с гидом</p><p> - транспортное обслуживание</p><p>❌ В стоимость не входит:</p><p> - входные билеты на платные объекты,</p><p> - питание и напитки,</p><p> - платные парковки и дороги (при их наличии).</p><p>🗓 Начало — в удобное для вас время. Старт и финиш — по любому адресу в городе.</p><p>Напишите, чтобы выбрать дату, длительность и вариант транспорта — помогу подобрать оптимальный формат.</p></template>
+    <template id="trip-desc-6"><p>🚗 Увидьте Петербург с лучших видовых точек в комфортном авто, с профессиональным гидом.</p><p>За 2–4 часа маршрут охватывает главные достопримечательности города: вы узнаете историю мест, сделаете красивые фото и по-настоящему полюбите Петербург.</p><p>📍 Что увидите на маршруте:</p><p>- набережные Невы</p><p>- Невский проспект и Казанский собор</p><p>- Стрелку Васильевского острова и панорамы реки Невы</p><p>- Петропавловскую крепость</p><p>- Здание 12 коллегий (университет)</p><p>- Мосты и парадный центр города</p><p>- Адмиралтейство</p><p>- Сенатскую площадь и Медный всадник</p><p>- Исаакиевскую площадь</p><p>- Дворцовую площадь</p><p>- Марсово поле</p><p>- Михайловский дворец и Инженерный замок</p><p>- Крейсер «Аврора»</p><p>- Смольный собор и Смольный</p><p>По пути — многочисленные непродолжительные остановки для фотографий.</p><p>Маршрут гибкий: программу скорректируем в процессе под ваши пожелания.</p><p>🚘 Выберите удобный транспорт:</p><p>- ваш собственный автомобиль</p><p>- седан Citroën C4 до 4 гостей</p><p>- панорамный Peugeot 3008 до 4 гостей</p><p>- панорамный минивэн Ford Tourneo до 6 гостей</p><p>⏱ Длительность на выбор: 2, 3 часа и на целый день.</p><p>💰 <strong>Стоимость за 3 часа</strong>:</p><p>🔸 экскурсия на вашем транспорте 5000₽ (без машины гида),</p><p>🔸 на седане Ситроен С4 до 4 гостей 8000₽,</p><p>🔸 на панорамном Пежо 3008 до 4 гостей 9000₽,</p><p>🔸 на панорамном минивэне Ford Tourneo до 6 гостей 11000₽.</p><p>💰 <strong>Стоимость за 4 часа</strong>:</p><p>🔸 экскурсия на вашем транспорте 6000₽,</p><p>🔸 на седане Ситроен С4 до 4 гостей 9500₽,</p><p>🔸 на панорамном Пежо 3008 до 4 гостей 10500₽,</p><p>🔸 на панорамном минивэне Ford Tourneo до 6 гостей 12500₽.</p><p>💰 <strong>Стоимость за 2 часа</strong>:</p><p>🔸 экскурсия на вашем транспорте 4000₽,</p><p>🔸 на седане Ситроен С4 до 4 гостей 6500₽,</p><p><strong>🔸 </strong>на панорамном Пежо 3008 до 4 гостей 7500₽,</p><p>🔸 на панорамном минивэне Ford Tourneo до 6 гостей 9000₽.</p><p>✅ В стоимость входит:</p><p>- профессиональная экскурсия с гидом</p><p>- транспортное обслуживание</p><p>❌ В стоимость не входит:</p><p>- входные билеты на платные объекты,</p><p>- питание и напитки,</p><p>- платные парковки и дороги (при их наличии).</p><p>🗓 Начало — в удобное для вас время. Старт и финиш — по любому адресу в городе.</p><p>Напишите, чтобы выбрать дату, длительность и вариант транспорта — помогу подобрать оптимальный формат.</p></template>
 
     <template id="trip-desc-3"><p>Без радиооборудования группа не более 3-4 человек.</p><p>С моим радиооборудованием группа до  6 человек.</p><p>Для больших групп рекомендую брать профессиональное радиоборудование.</p></template>
 
@@ -1406,13 +1622,20 @@
     <template id="trip-desc-40"><p>Пешеходная экскурсия по Петербургу</p></template>
 
 
+
+
+
 <script>
     const BROCHURE_TRIPS = {
         
         "5": {
             id:  5 ,
             name: "Кронштадт - морская столица России",
-            announce: "Вы увидите знаменитый Морской Никольский Собор на Якорной площади, памятник Петру I, Петровский док и разводной мост, Футшток и Синий мост, военные корабли, Остров Фортов... Индивидуальная экскурсия в Кронштадт из Санкт-Петербурга до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу и форту Риф. ",
+            announce: "На моей машине, вашем транспорте. Вы увидите знаменитый Морской Никольский Собор на Якорной площади, памятник Петру I, Петровский док и разводной мост, Футшток и Синий мост, военные корабли, Остров Фортов... Индивидуальная экскурсия в Кронштадт из Санкт-Петербурга до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу и форту Риф. ",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 07:00 до 16:00",
             durations: ["4 ч","5 ч","6 ч","7 ч","8 ч","10 ч"],
@@ -1423,7 +1646,11 @@
         "4": {
             id:  4 ,
             name: "Экскурсия в Царское Село с гидом",
-            announce: "Вы увидите Екатерининский дворец и Янтарную комнату, прогуляетесь по парку с персональным гидом. Индивидуальная экскурсия до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу и паркам ГМЗ Царское село. ",
+            announce: "На моей машине, вашем транспорте, или пешком. Вы увидите Екатерининский дворец и Янтарную комнату, прогуляетесь по парку с персональным гидом. Индивидуальная экскурсия до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу и паркам ГМЗ Царское село. ",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 08:00 до 15:00",
             durations: ["5 ч","6 ч","7 ч","10 ч"],
@@ -1433,8 +1660,12 @@
         
         "2": {
             id:  2 ,
-            name: "Гатчина с индивидуальным гидом во дворце ",
-            announce: "Гатчинский дворец дышит историей, вы увидите уникальные парадные залы и колекцию оружия Орлова, Павла Петровича и других хозяев дворца... Не зря Гатчину называли до революции загородным эрмитажем. Вас ждет индивидуальная в Гатчинском дворце и парк до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу, Ленобласти и ГМЗ Гатчина. Эта экскурсия раскроет вам историческую эпоху!",
+            name: "Гатчина с индивидуальным гидом во дворце",
+            announce: "На моей машине, вашем транспорте, или пешком. Гатчинский дворец дышит историей, вы увидите уникальные парадные залы и колекцию оружия Орлова, Павла Петровича и других хозяев дворца... Не зря Гатчину называли до революции загородным эрмитажем. Вас ждет индивидуальная в Гатчинском дворце и парк до 6 гостей на машине аттестованного экскурсовода по Санкт-Петербургу, Ленобласти и ГМЗ Гатчина. Эта экскурсия раскроет вам историческую эпоху!",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 08:00 до 14:00",
             durations: ["5 ч","6 ч","7 ч","8 ч"],
@@ -1445,8 +1676,12 @@
         "7": {
             id:  7 ,
             name: "Выборг - удивительный город",
-            announce: "Выборг уникальный средневековый порубежный грод: шведский, российский, финский и советский... Вы увидите и узнаете максимально много интересного. Вас ждет парк Монрепо, замок, Часовая башня по авторскому маршруту.",
-            price: "от 11 000 ₽",
+            announce: "На моей машине или вашем транспорте. Выборг это уникальный средневековый порубежный грод: шведский, российский, финский и советский... Вы увидите и узнаете максимально много интересного. Вас ждет парк Монрепо, замок, Часовая башня по авторскому маршруту.",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
+            price: "от 10 000 ₽",
             hours: "Старт с 07:00 до 13:00",
             durations: ["10 ч"],
             types: ["на машине гида индивидуальная до 6 гостей","на транспорте заказчика (машина, автобус)","пешеходная (без транспорта)"],
@@ -1455,8 +1690,12 @@
         
         "1": {
             id:  1 ,
-            name: "Фонтаны Петергофа - фотопрогулка",
-            announce: "Очень красивая прогулка по Нижнему парку: мы увидим и сделаем фотографии у всех фонтанов, а при желании сможем посетить Большой или один из малых дворцов и Гроты. По дороге гид расскажет о фонтанной системе, истории Петергофа и Петергофской дороге.",
+            name: "Фонтаны Петергофа - прогулка с собеседником-фотографом",
+            announce: "На моей машине или вашем транспорте, пешком. Очень красивая прогулка по Нижнему парку: мы увидим и сделаем фотографии у всех фонтанов, а при желании сможем посетить Большой или один из малых дворцов и Гроты. По дороге гид расскажет о фонтанной системе, истории Петергофа и Петергофской дороге.",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 08:00 до 16:00",
             durations: ["5 ч","6 ч"],
@@ -1468,6 +1707,10 @@
             id:  11 ,
             name: "Дорога Жизни",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 08:00 до 14:00",
             durations: ["5 ч","6 ч","10 ч"],
@@ -1479,6 +1722,10 @@
             id:  12 ,
             name: "Провыв Блокады, Невский пятачок",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 08:00 до 14:00",
             durations: ["5 ч","6 ч","7 ч","10 ч"],
@@ -1490,6 +1737,10 @@
             id:  13 ,
             name: "Павловск",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 08:00 до 14:00",
             durations: ["6 ч","7 ч","10 ч"],
@@ -1501,6 +1752,10 @@
             id:  14 ,
             name: "Карелия - Рускеала, Сортавала 1 день",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 12 000 ₽",
             hours: "Старт с 06:00 до 11:00",
             durations: ["14 ч"],
@@ -1512,6 +1767,10 @@
             id:  15 ,
             name: "Карелия - Рускеала, Сортавала 2 дня + отель",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 24 000 ₽",
             hours: "Старт с 06:00 до 12:00",
             durations: ["38 ч"],
@@ -1523,6 +1782,10 @@
             id:  16 ,
             name: "Ораниенбаум (Меншиковский дворец, Катальная горка)",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 08:30 до 14:00",
             durations: ["6 ч","7 ч","10 ч"],
@@ -1534,6 +1797,10 @@
             id:  19 ,
             name: "Тихвин",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 10 000 ₽",
             hours: "Старт с 06:00 до 11:00",
             durations: ["12 ч"],
@@ -1545,6 +1812,10 @@
             id:  20 ,
             name: "Тихвин + Старая Ладога",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 12 000 ₽",
             hours: "Старт с 06:00 до 10:00",
             durations: ["14 ч"],
@@ -1556,6 +1827,10 @@
             id:  21 ,
             name: "Старая и Новая Ладога",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 10 000 ₽",
             hours: "Старт с 08:00 до 12:00",
             durations: ["10 ч"],
@@ -1567,6 +1842,10 @@
             id:  22 ,
             name: "Шлиссельбург и крепость Орешек",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 7 000 ₽",
             hours: "Старт с 08:00 до 11:00",
             durations: ["6 ч","7 ч","8 ч","10 ч"],
@@ -1578,6 +1857,10 @@
             id:  23 ,
             name: "Комарово, Репино, Сестрорецк, Зеленогорск",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "по запросу",
             hours: "Старт с 08:00 до 14:00",
             durations: ["5 ч","6 ч","7 ч","8 ч","10 ч"],
@@ -1589,6 +1872,10 @@
             id:  24 ,
             name: "Петергофская дорога",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 07:00 до 16:00",
             durations: ["5 ч","10 ч"],
@@ -1600,6 +1887,10 @@
             id:  34 ,
             name: "Монастырь Александра Свирского",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "по запросу",
             hours: "Старт с 07:00 до 09:00",
             durations: ["15 ч"],
@@ -1611,6 +1902,10 @@
             id:  35 ,
             name: "Гатчинский район - знакомый и не знакомый",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 10 000 ₽",
             hours: "Старт с 07:00 до 10:00",
             durations: ["10 ч"],
@@ -1622,6 +1917,10 @@
             id:  39 ,
             name: "Гатчина и Павловск - разные и прекрасные!",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 10 000 ₽",
             hours: "Старт с 08:00 до 10:00",
             durations: ["10 ч"],
@@ -1633,6 +1932,10 @@
             id:  38 ,
             name: "Экскурсионный трансфер с пригородной экскурсией",
             announce: "Экскурсионный трансфер по Санкт-Петербургу аэропорт/вокзал Выгодно как по прибытии в город, так и при выезде домой!",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 9 500 ₽",
             hours: "Старт с 06:00 до 14:00",
             durations: ["5 ч","6 ч","7 ч","10 ч"],
@@ -1643,30 +1946,42 @@
         
         "6": {
             id:  6 ,
-            name: "Обзорная по Санкт-Петербургу на автомобиле",
-            announce: "С аттестованным гидом вы увидите основные достопримечательности города, узнаете историю, сделаете фото и полюбите Санкт-Петербург.",
+            name: "Обзорная по Санкт-Петербургу",
+            announce: "На моей машине, вашем транспорте. С аттестованным гидом вы увидите основные достопримечательности города, узнаете историю, сделаете фотографии и полюбите Санкт-Петербург.",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 06:00 до 22:00",
             durations: ["2 ч","3 ч","4 ч","5 ч"],
-            types: ["на машине гида индивидуальная до 6 гостей","на транспорте заказчика (машина, автобус)","пешеходная (без транспорта)"],
-            images: ["images\/img_1797710394258673476.webp"]
+            types: ["на машине гида индивидуальная до 6 гостей","на транспорте заказчика (машина, автобус)"],
+            images: ["images\/img_1797710394258673476.webp","images\/img_1798668848713112188.webp","images\/img_1798668850905994752.webp","images\/img_1798668853691428867.webp","images\/img_1798668856557902961.webp","images\/img_1798668858890694801.webp","images\/img_1798668860368841430.webp","images\/img_1798668863153438256.webp"]
         },
         
         "3": {
             id:  3 ,
-            name: "Прогулка но Невскому",
-            announce: "Прогуляемся по Невскому проспекту и Вы услышите много интересного об истории Санкт-Петербурга, самом Невском проспекте.",
+            name: "Прогулка но Невскому проспекту",
+            announce: "Прогуляемся по Невскому проспекту и Вы услышите много интересного об истории Санкт-Петербурга, Невском проспекте и окружающих его площадях.",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 4 500 ₽",
             hours: "Старт с 09:00 до 20:00",
             durations: ["2 ч","3 ч"],
-            types: ["на транспорте заказчика (машина, автобус)","пешеходная (без транспорта)"],
+            types: ["пешеходная (без транспорта)"],
             images: ["images\/8c5c3338d1421f77.jpg","images\/img_1798565695378922772.webp","images\/img_1798565697310137505.webp","images\/img_1798565698962642443.webp","images\/img_1798565700099655542.webp","images\/img_1798565701262210426.webp"]
         },
         
         "8": {
             id:  8 ,
-            name: "Экскурсия по новой туристской географии",
-            announce: "Видовая экскурсия на машине с тоннелем под морскими кораблями и мостом над ними же... Виды в хорошую погоду и на закате фанстастические. Я могу даже к классической обзорной экскурсии добавить объекты \"Новой Географии\", а Лахта-центр отлично ложится на поездку в Кронштадт... Санкт-Петербург остается самим собой, а \"Газпромбург\" эпохи Путина его гармонично дополняет. ",
+            name: "Экскурсия по новой туристской географии Питера",
+            announce: "На моей машине или вашем транспорте.  Видовая экскурсия на машине с тоннелем под морскими кораблями и мостом над ними же... Виды в хорошую погоду и на закате фанстастические. Я могу даже к классической обзорной экскурсии добавить объекты \"Новой Географии\", а Лахта-центр отлично ложится на поездку в Кронштадт... Санкт-Петербург остается самим собой, а \"Газпромбург\" эпохи Путина его гармонично дополняет. ",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 08:00 до 16:00",
             durations: ["2 ч","3 ч","4 ч"],
@@ -1678,6 +1993,10 @@
             id:  9 ,
             name: "Блокада и оборона Ленинграда",
             announce: "Блокада и оборона Ленинграда с посещением Пискаревского кладбища (на транспорте),\r\nБлокада и оборона Ленинграда + экскурсия по музею Обороны Ленинграда в особняке Румянцева (на транспорте),\r\n",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 08:00 до 16:00",
             durations: ["2 ч","3 ч"],
@@ -1689,6 +2008,10 @@
             id:  10 ,
             name: "Блокадная прогулка по Ленинграду",
             announce: "Пешеходная экскурсия по Блокадному Ленинграду позволит представить всю сложность тех далеких дней, вы увидите Невский проспект и его окружение глазами того сложнейшего для ленинградцев времени...",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 3 000 ₽",
             hours: "Старт с 09:00 до 18:00",
             durations: ["1 ч","1.5 ч","2 ч","2.5 ч","3 ч","3.5 ч","4 ч"],
@@ -1700,6 +2023,10 @@
             id:  17 ,
             name: "Ораниенбаум (парк, Меншиковский дворец)",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 000 ₽",
             hours: "Старт с 09:00 до 18:00",
             durations: ["5 ч","6 ч","10 ч"],
@@ -1711,6 +2038,10 @@
             id:  18 ,
             name: "Ораниенбаум (Китайский + Меншиковский дворец, Катальная горка)",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "по запросу",
             hours: "Старт с 08:00 до 12:00",
             durations: ["6 ч","7 ч","8 ч","10 ч"],
@@ -1722,6 +2053,10 @@
             id:  25 ,
             name: "Разведение мостов над Невой на авто",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 8 000 ₽",
             hours: "Старт с 21:00 до 23:59",
             durations: ["2 ч","3 ч","4 ч"],
@@ -1732,18 +2067,26 @@
         "26": {
             id:  26 ,
             name: "Историческая обзорная по Санкт-Петербургу",
-            announce: "Вы увидите город по другому: с графическими изоражениями и планами, узнаете историю создания. Рассказ по периодам правления императоров (авторская). ",
+            announce: "На моей машине, вашем транспорте, или пешком. Вы увидите город по другому: с графическими изоражениями и планами, узнаете историю создания. Рассказ по периодам правления императоров (авторская). ",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 07:00 до 20:00",
             durations: ["2 ч","3 ч"],
-            types: ["на машине гида индивидуальная до 6 гостей","на транспорте заказчика (машина, автобус)","пешеходная (без транспорта)"],
-            images: ["images\/img_1798506630123956287.webp"]
+            types: ["на машине гида индивидуальная до 6 гостей","на транспорте заказчика (машина, автобус)"],
+            images: ["images\/img_1798506630123956287.webp","images\/img_1798669095933981334.webp","images\/img_1798669098678663210.webp","images\/img_1798669101479562628.webp","images\/img_1798669104628509049.webp","images\/img_1798669107105579402.webp","images\/img_1798669204084254319.webp","images\/img_1798669205268116817.webp","images\/img_1798669206421514369.webp","images\/img_1798669207310379454.webp","images\/img_1798669208125249045.webp","images\/img_1798669208805445875.webp","images\/img_1798669209447645025.webp","images\/img_1798669255409552057.webp","images\/img_1798669256160486725.webp"]
         },
         
         "27": {
             id:  27 ,
             name: "Петровский Петербург",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 07:00 до 18:00",
             durations: ["2 ч","3 ч"],
@@ -1755,6 +2098,10 @@
             id:  28 ,
             name: "Храмы Петербурга",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "по запросу",
             hours: "Старт с 08:00 до 17:00",
             durations: ["2 ч"],
@@ -1766,6 +2113,10 @@
             id:  29 ,
             name: "Рождественская праздничная вечерняя",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 09:00 до 21:00",
             durations: ["2 ч","2.5 ч","3 ч"],
@@ -1777,6 +2128,10 @@
             id:  30 ,
             name: "Нарвская - пешеходная экскурсия",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 3 000 ₽",
             hours: "Старт с 08:00 до 21:00",
             durations: ["1.5 ч","2 ч","2.5 ч","3 ч"],
@@ -1788,6 +2143,10 @@
             id:  31 ,
             name: "Петропавловская крепость пешеходная",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 3 000 ₽",
             hours: "Старт с 10:00 до 16:00",
             durations: ["1 ч","1.5 ч","2 ч"],
@@ -1799,6 +2158,10 @@
             id:  32 ,
             name: "Таинственный Петербург",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 09:00 до 21:00",
             durations: ["2 ч","3 ч"],
@@ -1810,6 +2173,10 @@
             id:  33 ,
             name: "Гранд-макет Россия",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "по запросу",
             hours: "Старт с 10:00 до 18:00",
             durations: ["1 ч","1.5 ч","2 ч"],
@@ -1821,6 +2188,10 @@
             id:  36 ,
             name: "Пешеходная по центру Санкт-Петербурга",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 08:00 до 18:00",
             durations: ["2 ч","3 ч"],
@@ -1832,6 +2203,10 @@
             id:  37 ,
             name: "Экскурсионный трансфер по Санкт-Петербургу",
             announce: "Экскурсионный трансфер по Санкт-Петербургу аэропорт/вокзал\r\nВыгодно как по прибытии в город, так и при выезде домой!",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 6 500 ₽",
             hours: "Старт с 06:00 до 22:00",
             durations: ["2 ч","3 ч","4 ч","5 ч"],
@@ -1843,6 +2218,10 @@
             id:  40 ,
             name: "Пешеходная экскурсия по Петербургу",
             announce: "",
+            is_group:  false ,
+            adult_price:  0 ,
+            child_price:  0 ,
+            meeting_point: "",
             price: "от 5 000 ₽",
             hours: "Старт с 07:00 до 22:00",
             durations: ["2 ч","3 ч"],
@@ -1898,15 +2277,32 @@
         
         const badgesEl = document.getElementById('modal-badges');
         badgesEl.innerHTML = '';
-        const addBadge = (text, isGray) => {
+        const addBadge = (text, customStyle) => {
             const span = document.createElement('span');
-            span.className = 'modal-badge' + (isGray ? ' modal-badge-gray' : '');
+            span.className = 'modal-badge' + (customStyle === 'gray' ? ' modal-badge-gray' : '');
+            if (customStyle === 'purple') {
+                span.style.background = '#f3e8ff';
+                span.style.color = '#6b21a8';
+            }
             span.textContent = text;
             badgesEl.appendChild(span);
         };
-        addBadge('🕒 ' + trip.hours, false);
-        (trip.durations || []).forEach(d => addBadge('⏱ ' + d, false));
-        (trip.types || []).forEach(tp => addBadge(tp, true));
+
+        if (trip.is_group) {
+            let groupLabel = `👥 Сборная группа • взр. ${trip.adult_price} ₽`;
+            if (trip.child_price > 0) {
+                groupLabel += ` / дет. ${trip.child_price} ₽`;
+            }
+            addBadge(groupLabel, 'purple');
+            if (trip.meeting_point) {
+                addBadge('📍 Сбор: ' + trip.meeting_point, 'gray');
+            }
+        } else {
+            addBadge('🕒 ' + trip.hours, '');
+        }
+
+        (trip.durations || []).forEach(d => addBadge('⏱ ' + d, ''));
+        (trip.types || []).forEach(tp => addBadge(tp, 'gray'));
 
         
         const tpl = document.getElementById('trip-desc-' + id);
@@ -1917,9 +2313,10 @@
             descEl.textContent = trip.announce || 'Подробную программу маршрута уточняйте у гида.';
         }
 
+        
         const bookBtn = document.getElementById('modal-book-btn');
         if (bookBtn && APP_BASE_URL) {
-            bookBtn.href = APP_BASE_URL + '/?trip=' + trip.id;
+            bookBtn.href = `${APP_BASE_URL.replace(/\/$/, '')}/?book_trip=${trip.id}`;
         }
 
         document.getElementById('trip-modal').classList.add('open');
@@ -1946,8 +2343,8 @@
             if (modal) modal.style.position = 'fixed';
         }, 500);
     }
-
 </script>
+
 
 </body>
 </html>
